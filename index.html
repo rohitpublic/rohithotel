@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ROHIT HOTEL - comfortable rooms, dining and warm hospitality in Banaras." />
+  <title>ROHIT HOTEL | Stay in Comfort</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="topline">Welcome to ROHIT HOTEL · Your comfortable stay in Banaras</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Rohit Hotel home"><span class="brand-mark">R</span><span>ROHIT
+        <b>HOTEL</b></span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#rooms">Rooms</a>
+      <a href="#facilities">Facilities</a><a href="#restaurant">Restaurant</a><a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+      <a class="nav-book" href="#booking">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">A WARM WELCOME TO BANARAS</p>
+        <h1>Stay relaxed.<br><em>Feel at home.</em></h1>
+        <p class="hero-copy">Comfortable rooms, thoughtful facilities and warm hospitality for every journey.</p>
+        <div class="hero-actions"><a class="btn btn-light" href="#rooms">Explore Rooms</a><a class="btn btn-outline"
+            href="#booking">Book Your Stay</a></div>
+      </div>
+      <div class="hero-note"><span>✦</span> Comfort · Care · Convenience</div>
+    </section>
+
+    <section class="booking-strip" id="booking">
+      <div class="booking-heading"><span class="eyebrow">PLAN YOUR VISIT</span>
+        <h2>Book your stay</h2>
+      </div>
+      <form id="bookingForm" class="quick-form">
+        <label>Check-in<input type="date" id="checkin" required></label>
+        <label>Check-out<input type="date" id="checkout" required></label>
+        <label>Guests<select id="guests">
+            <option>1 Guest</option>
+            <option selected>2 Guests</option>
+            <option>3 Guests</option>
+            <option>4 Guests</option>
+            <option>5 Guests</option>
+            <option>6 Guests</option>
+          </select></label>
+        <label>Room type<select id="roomChoice">
+            <option>Single Room</option>
+            <option>Double Room</option>
+            <option>Deluxe Room</option>
+            <option>Executive Room</option>
+            <option>Family Room</option>
+            <option>Luxury Suite</option>
+          </select></label>
+        <button class="btn btn-primary" type="submit">Enquire on WhatsApp <span>↗</span></button>
+      </form>
+      <p class="form-hint">This form prepares a booking enquiry in WhatsApp. Your stay is confirmed only after the hotel
+        replies.</p>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-photo image-frame"><img
+          src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85"
+          alt="Welcoming hotel exterior and pool area"></div>
+      <div class="about-copy">
+        <p class="eyebrow">ABOUT ROHIT HOTEL</p>
+        <h2>A comfortable stay,<br><em>made memorable.</em></h2>
+        <p>Welcome to ROHIT HOTEL, a welcoming place to relax and recharge in Banaras. Whether you are visiting for a
+          family trip, a business stay or a city break, our aim is to make your time comfortable and convenient.</p>
+        <div class="ticks"><span>✓ Comfortable rooms</span><span>✓ Friendly hospitality</span><span>✓ Convenient
+            facilities</span></div>
+        <a class="text-link" href="#contact">Get in touch <b>→</b></a>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="rooms">
+      <div class="section-heading">
+        <p class="eyebrow">REST EASY</p>
+        <h2>Find your perfect room</h2>
+        <p>Choose from six room options for your kind of stay.</p>
+      </div>
+      <div class="room-grid">
+        <article class="room-card"><img
+            src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85"
+            alt="Single room interior">
+          <div class="room-info">
+            <div class="room-title">
+              <h3>Single Room</h3><span>1 Guest</span>
+            </div>
+            <p>Smart, comfortable space for solo travellers.</p>
+            <div class="room-bottom"><strong>₹1,500 <small>/ night</small></strong><button class="small-book"
+                data-room="Single Room">Book</button></div>
+          </div>
+        </article>
+        <article class="room-card"><img
+            src="https://images.unsplash.com/photo-1611892440504-0a7c2c7e5f8b?auto=format&fit=crop&w=900&q=85"
+            alt="Double room with double bed">
+          <div class="room-info">
+            <div class="room-title">
+              <h3>Double Room</h3><span>2 Guests</span>
+            </div>
+            <p>A relaxing room for couples or friends.</p>
+            <div class="room-bottom"><strong>₹2,000 <small>/ night</small></strong><button class="small-book"
+                data-room="Double Room">Book</button></div>
+          </div>
+        </article>
+        <article class="room-card"><img
+            src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85"
+            alt="Deluxe hotel room">
+          <div class="room-info">
+            <div class="room-title">
+              <h3>Deluxe Room</h3><span>2 Guests</span>
+            </div>
+            <p>Extra space and a little more room to unwind.</p>
+            <div class="room-bottom"><strong>₹2,500 <small>/ night</small></strong><button class="small-book"
+                data-room="Deluxe Room">Book</button></div>
+          </div>
+        </article>
+        <article class="room-card"><img
+            src="https://images.unsplash.com/photo-1595576508898-0ad5c879a061?auto=format&fit=crop&w=900&q=85"
+            alt="Executive room interior">
+          <div class="room-info">
+            <div class="room-title">
+              <h3>Executive Room</h3><span>2–3 Guests</span>
+            </div>
+            <p>Designed for a productive and restful visit.</p>
+            <div class="room-bottom"><strong>₹3,000 <small>/ night</small></strong><button class="small-book"
+                data-room="Executive Room">Book</button></div>
+          </div>
+        </article>
+        <article class="room-card"><img
+            src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=85"
+            alt="Spacious family hotel room">
+          <div class="room-info">
+            <div class="room-title">
+              <h3>Family Room</h3><span>4 Guests</span>
+            </div>
+            <p>Room for the whole family to settle in.</p>
+            <div class="room-bottom"><strong>₹3,500 <small>/ night</small></strong><button class="small-book"
+                data-room="Family Room">Book</button></div>
+          </div>
+        </article>
+        <article class="room-card"><img
+            src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+            alt="Luxury suite sitting area">
+          <div class="room-info">
+            <div class="room-title">
+              <h3>Luxury Suite</h3><span>4–6 Guests</span>
+            </div>
+            <p>More space for a special and relaxed stay.</p>
+            <div class="room-bottom"><strong>₹5,000 <small>/ night</small></strong><button class="small-book"
+                data-room="Luxury Suite">Book</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="demo-note">Room names, availability and prices shown are sample content. Please confirm actual rates
+        with the hotel.</p>
+    </section>
+
+    <section class="section" id="facilities">
+      <div class="section-heading">
+        <p class="eyebrow">THOUGHTFUL EXTRAS</p>
+        <h2>Facilities for an easier stay</h2>
+        <p>Everyday comforts to help you feel at home.</p>
+      </div>
+      <div class="facility-grid">
+        <div class="facility"><span>⌁</span>
+          <h3>Free Wi-Fi</h3>
+          <p>Stay connected during your visit.</p>
+        </div>
+        <div class="facility"><span>❄</span>
+          <h3>Air Conditioning</h3>
+          <p>Relax in a comfortable room.</p>
+        </div>
+        <div class="facility"><span>♨</span>
+          <h3>Room Service</h3>
+          <p>Convenience at your room.</p>
+        </div>
+        <div class="facility"><span>▣</span>
+          <h3>Parking</h3>
+          <p>Parking information on request.</p>
+        </div>
+        <div class="facility"><span>▤</span>
+          <h3>Television</h3>
+          <p>Enjoy downtime after a busy day.</p>
+        </div>
+        <div class="facility"><span>✧</span>
+          <h3>Housekeeping</h3>
+          <p>Clean and cared-for spaces.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="restaurant-section" id="restaurant">
+      <div class="restaurant-image"><img
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85"
+          alt="Restaurant dining tables"></div>
+      <div class="restaurant-copy">
+        <p class="eyebrow light">GOOD FOOD, GOOD MOMENTS</p>
+        <h2>Make time for<br><em>something delicious.</em></h2>
+        <p>Enjoy a relaxed dining experience during your stay. Ask our team about current menu options and restaurant
+          timings.</p><a class="btn btn-light" href="#contact">Ask about dining</a>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow">A CLOSER LOOK</p>
+        <h2>Hotel gallery</h2>
+        <p>A glimpse of the spaces waiting to welcome you.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=900&q=85"
+          alt="Hotel exterior">
+        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=900&q=85"
+          alt="Hotel bedroom">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85"
+          alt="Restaurant">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=900&q=85"
+          alt="Deluxe room">
+        <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=900&q=85"
+          alt="Family room">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85"
+          alt="Suite interior">
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading">
+        <p class="eyebrow">GUEST EXPERIENCES</p>
+        <h2>Hospitality that feels personal</h2>
+        <p>We look forward to welcoming you.</p>
+      </div>
+      <div class="review-grid">
+        <blockquote>
+          <div class="stars">★★★★★</div>
+          <p>“A comfortable place to relax after exploring the city.”</p><cite>Guest review placeholder</cite>
+        </blockquote>
+        <blockquote>
+          <div class="stars">★★★★★</div>
+          <p>“The team made our visit feel easy and welcoming.”</p><cite>Guest review placeholder</cite>
+        </blockquote>
+        <blockquote>
+          <div class="stars">★★★★★</div>
+          <p>“A pleasant stay for our family trip.”</p><cite>Guest review placeholder</cite>
+        </blockquote>
+      </div>
+      <p class="demo-note">These are sample review texts, not verified customer testimonials. Replace them with genuine
+        guest reviews.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div>
+        <p class="eyebrow light">WE’RE HERE TO HELP</p>
+        <h2>Plan your visit to<br><em>ROHIT HOTEL.</em></h2>
+        <p>Banaras, Uttar Pradesh, India</p>
+        <div class="contact-lines">
+          <p>☎ <span>Phone: Add your hotel phone number</span></p>
+          <p>✉ <span>Email: Add your hotel email</span></p>
+          <p>⌖ <span>Address: Add your complete hotel address</span></p>
+        </div>
+        <a class="btn btn-light" href="#booking">Send a booking enquiry</a>
+      </div>
+      <div class="map-wrap"><iframe title="Map of Banaras"
+          src="https://www.google.com/maps?q=Banaras%2C%20Uttar%20Pradesh%2C%20India&output=embed" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="brand brand-footer" href="#home"><span class="brand-mark">R</span><span>ROHIT
+        <b>HOTEL</b></span></a>
+    <p>Comfort · Care · Convenience</p><small>© <span id="year"></span> ROHIT HOTEL. All rights reserved.</small>
+  </footer>
+  <a class="whatsapp-float" id="whatsappLink" href="#" aria-label="Contact hotel on WhatsApp">✆</a>
+  <script src="script.js"></script>
+</body>
+
+</html>
